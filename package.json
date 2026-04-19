@@ -1,0 +1,25 @@
+{
+  "name": "trending-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.2",
+  "scripts": {
+    "dev": "dotenvx run -f .env -- tsx watch main.ts",
+    "start": "dotenvx run -f .env -- tsx main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.71",
+    "@dotenvx/dotenvx": "^1.61.1",
+    "ai": "^6.0.168",
+    "tsx": "^4.21.0",
+    "zod": "^4.3.6"
+  }
+}
